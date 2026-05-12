@@ -18,11 +18,11 @@ const Hero = () => {
 
                     <div className="max-w-3xl ">
 
-                        <h1 className="text-white text-5xl md:text-6xl font-bold leading-tight mb-6">
+                        <h1 className="text-white text-5xl md:text-6xl font-bold leading-tight mb-6  cursor-pointer ">
                             India's First AI-Native MBA for Working Professionals.
                         </h1>
 
-                        <p className="text-gray-300 text-lg mb-8">
+                        <p className="text-gray-300 text-lg mb-8 cursor-pointer hover:text-[#92b8e0] transition duration-700">
                             Earn an MBA degree from IIM Sirmaur without quitting your job.
                         </p>
 

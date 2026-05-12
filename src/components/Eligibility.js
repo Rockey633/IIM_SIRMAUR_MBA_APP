@@ -25,7 +25,7 @@ const Eligibility = () => {
 
                         </h3>
 
-                        <ul className="space-y-4 text-gray-700">
+                        <ul className="space-y-4 text-gray-700  cursor-pointer">
 
                             <li>✔ Bachelor's Degree (50%+)</li>
 
@@ -35,7 +35,7 @@ const Eligibility = () => {
 
                     </div>
 
-                    <div className="bg-white p-8 rounded-2xl shadow">
+                    <div className="bg-white p-8 rounded-2xl shadow ">
 
                         <h3 className="text-2xl font-bold mb-6 text-[#081b33]">
 
@@ -43,11 +43,13 @@ const Eligibility = () => {
 
                         </h3>
 
-                        <ul className="space-y-4 text-gray-700">
+                        <ul className="space-y-4 text-gray-700 cursor-pointer ">
 
                             <li>✔ Application Deadline: 31st July 2026</li>
 
-                            <li>✔ Contact: +91 98765 43210</li>
+                            <li>✔<a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a></li>
 
                         </ul>
 

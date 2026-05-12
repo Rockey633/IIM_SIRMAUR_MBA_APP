@@ -37,7 +37,7 @@ const Features1 = () => {
 
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 cursor-pointer">
 
                     {
                         features.map((item, index) => (
